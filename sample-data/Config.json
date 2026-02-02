@@ -1,0 +1,22 @@
+{
+  "TestingMode": "System",
+  "Machines": [
+    "Win",
+    "Win ARM",
+    "Mac",
+    "Mac ARM"
+  ],
+  "OS": [
+    "Windows 11 x64",
+    "Windows 11 ARM",
+    "macOS Sonoma 14.5",
+    "macOS Sequoia 15.0"
+  ],
+  "Browsers": [
+    "Chrome",
+    "Edge",
+    "Firefox",
+    "Safari"
+  ]
+}
+

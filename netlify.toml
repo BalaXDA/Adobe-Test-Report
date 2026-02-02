@@ -1,0 +1,17 @@
+# Netlify Configuration for React Frontend
+
+[build]
+  # Build command - installs dependencies and builds the frontend
+  command = "cd frontend && npm install && npm run build"
+  # Directory to publish - React build output
+  publish = "frontend/build"
+
+# SPA redirect rule - ensures React Router works correctly
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Optional: Configure build environment variables
+[build.environment]
+  NODE_VERSION = "18"

@@ -1,0 +1,498 @@
+/* Professional Report Styling */
+.professional-report {
+  background: #ffffff;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2d3748;
+  line-height: 1.6;
+}
+
+/* 1. Header Section */
+.report-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header-left .product-name {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.header-left .report-type {
+  font-size: 16px;
+  opacity: 0.95;
+  font-weight: 500;
+}
+
+.header-right {
+  text-align: right;
+}
+
+.header-right .report-date {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.export-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-export {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-export:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+/* 2. Test Summary Table */
+.summary-section {
+  margin-bottom: 30px;
+}
+
+.section-heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #667eea;
+}
+
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.summary-table thead {
+  background: #f7fafc;
+}
+
+.summary-table th {
+  padding: 15px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #4a5568;
+  border: 1px solid #e2e8f0;
+}
+
+.summary-table td {
+  padding: 15px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  border: 1px solid #e2e8f0;
+}
+
+.percentage-row td {
+  font-size: 14px;
+  font-weight: 500;
+  background: #f7fafc;
+}
+
+.status-pass {
+  color: #48bb78;
+}
+
+.status-fail {
+  color: #f56565;
+}
+
+.status-blocked {
+  color: #ed8936;
+}
+
+.status-untested {
+  color: #4299e1;
+}
+
+.status-na {
+  color: #a0aec0;
+}
+
+/* 3. Configuration Section */
+.config-section {
+  margin-bottom: 30px;
+  background: #f7fafc;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.config-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.config-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.config-item strong {
+  min-width: 180px;
+  color: #4a5568;
+}
+
+.browser-tag {
+  display: inline-block;
+  background: #667eea;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  margin-right: 8px;
+  font-weight: 500;
+}
+
+.env-badge {
+  background: #48bb78;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* 4. Test Notes Section */
+.notes-section {
+  margin-bottom: 30px;
+}
+
+.subsection-heading {
+  font-size: 16px;
+  font-weight: 600;
+  color: #4a5568;
+  margin: 20px 0 15px 0;
+}
+
+.bugs-logged-section {
+  margin-bottom: 25px;
+}
+
+.bugs-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.bugs-table th {
+  background: #f7fafc;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #4a5568;
+  border: 1px solid #e2e8f0;
+}
+
+.bugs-table td {
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.bug-id {
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+  color: #667eea;
+}
+
+.priority-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.priority-critical {
+  background: #f56565;
+  color: white;
+}
+
+.priority-high {
+  background: #ed8936;
+  color: white;
+}
+
+.priority-medium {
+  background: #4299e1;
+  color: white;
+}
+
+.priority-low {
+  background: #a0aec0;
+  color: white;
+}
+
+.status-badge-small {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  background: #e2e8f0;
+  color: #4a5568;
+}
+
+.known-issues-section {
+  background: #fffaf0;
+  padding: 20px;
+  border-left: 4px solid #ed8936;
+  border-radius: 4px;
+}
+
+.notes-list {
+  margin: 10px 0;
+  padding-left: 25px;
+}
+
+.notes-list li {
+  margin-bottom: 8px;
+  color: #4a5568;
+}
+
+/* 5. Summary Paragraph */
+.summary-paragraph-section {
+  margin-bottom: 30px;
+  background: #f0f4f8;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e0;
+}
+
+.summary-paragraph p {
+  margin-bottom: 15px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.summary-paragraph p:last-child {
+  margin-bottom: 0;
+}
+
+.highlight-pass {
+  color: #48bb78;
+  font-weight: 700;
+}
+
+.highlight-fail {
+  color: #f56565;
+  font-weight: 700;
+}
+
+.highlight-blocked {
+  color: #ed8936;
+  font-weight: 700;
+}
+
+.highlight-untested {
+  color: #4299e1;
+  font-weight: 700;
+}
+
+.highlight-na {
+  color: #a0aec0;
+  font-weight: 700;
+}
+
+/* 6. Graph Section */
+.graph-section {
+  margin-bottom: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.chart-container-horizontal {
+  height: 300px;
+  margin-bottom: 20px;
+}
+
+.legend-horizontal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+  background: #f7fafc;
+  border-radius: 6px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+}
+
+.legend-label {
+  font-size: 14px;
+  color: #4a5568;
+  font-weight: 500;
+}
+
+/* 7. Device Configuration Table */
+.device-config-section {
+  margin-bottom: 30px;
+}
+
+.device-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.device-table th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.device-table td {
+  padding: 15px;
+  border: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.device-table tbody tr:nth-child(even) {
+  background: #f7fafc;
+}
+
+.device-table tbody tr:hover {
+  background: #edf2f7;
+}
+
+.device-name {
+  font-weight: 600;
+  color: #667eea;
+}
+
+/* 8. Closing Section */
+.closing-section {
+  background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.closing-note p {
+  margin-bottom: 15px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #2d3748;
+}
+
+.closing-note p:last-child {
+  margin-bottom: 0;
+}
+
+.sign-off {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 2px solid #cbd5e0;
+  font-size: 14px;
+  color: #4a5568;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .professional-report {
+    padding: 20px;
+  }
+
+  .report-header-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .header-right {
+    text-align: left;
+  }
+
+  .export-buttons {
+    flex-direction: column;
+  }
+
+  .summary-table td,
+  .summary-table th {
+    padding: 10px 5px;
+    font-size: 12px;
+  }
+
+  .config-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .config-item strong {
+    min-width: auto;
+  }
+
+  .legend-horizontal {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Print Styles for PDF Export */
+@media print {
+  .professional-report {
+    padding: 20px;
+  }
+
+  .export-buttons {
+    display: none;
+  }
+
+  .report-header-section {
+    background: #667eea !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page-break {
+    page-break-after: always;
+  }
+}

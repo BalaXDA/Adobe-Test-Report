@@ -1,0 +1,148 @@
+.bug-tracker-section .card-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.bug-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.count-badge.critical {
+  background: linear-gradient(135deg, #f56565 0%, #c53030 100%);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(245, 101, 101, 0.7);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(245, 101, 101, 0);
+  }
+}
+
+.bug-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.bug-table thead {
+  background: linear-gradient(135deg, #f56565 0%, #c53030 100%);
+  color: white;
+}
+
+.bug-table th {
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.bug-table tbody tr {
+  border-bottom: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.bug-table tbody tr:hover {
+  background: #f7fafc;
+  transform: scale(1.01);
+}
+
+.bug-table tbody tr.high-priority-row {
+  background: #fff5f5;
+  border-left: 4px solid #f56565;
+}
+
+.bug-table td {
+  padding: 14px 16px;
+  vertical-align: middle;
+}
+
+.bug-id {
+  font-weight: 700;
+  color: #c53030;
+  font-family: 'Courier New', monospace;
+  white-space: nowrap;
+}
+
+.bug-summary {
+  font-weight: 500;
+  max-width: 350px;
+}
+
+.reporter {
+  color: #4a5568;
+  font-weight: 500;
+}
+
+.date {
+  color: #718096;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.bug-status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.bug-status-open {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+.bug-status-progress {
+  background: #bee3f8;
+  color: #2c5282;
+}
+
+.bug-status-resolved {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.bug-status-closed {
+  background: #e2e8f0;
+  color: #2d3748;
+}
+
+.bug-status-default {
+  background: #feebc8;
+  color: #7c2d12;
+}
+
+@media (max-width: 768px) {
+  .bug-table th,
+  .bug-table td {
+    padding: 10px 8px;
+  }
+
+  .bug-summary {
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .bug-badges {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+
